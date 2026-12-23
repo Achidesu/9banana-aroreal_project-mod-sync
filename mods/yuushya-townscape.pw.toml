@@ -1,0 +1,12 @@
+name = "Yuushya Townscape"
+filename = "yuushya-1.20.1-fabric-2.2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lfVtagkm/versions/ly2Y9XSU/yuushya-1.20.1-fabric-2.2.3.jar"
+hash-format = "sha1"
+hash = "58b6fe02ef22cb472c8b6b27c3e9ca464aef51bc"
+
+[update.modrinth]
+mod-id = "lfVtagkm"
+version = "ly2Y9XSU"

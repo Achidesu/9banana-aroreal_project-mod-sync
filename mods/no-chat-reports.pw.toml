@@ -1,0 +1,12 @@
+name = "No Chat Reports"
+filename = "NoChatReports-FABRIC-MC1.20.1-v2.2.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qQyHxfxd/versions/Qg7Ovjuy/NoChatReports-FABRIC-MC1.20.1-v2.2.6.jar"
+hash-format = "sha1"
+hash = "1821fb823e3b9497fa7419567cc910b0a4a8e9d9"
+
+[update.modrinth]
+mod-id = "qQyHxfxd"
+version = "Qg7Ovjuy"

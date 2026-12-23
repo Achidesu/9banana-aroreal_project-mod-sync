@@ -1,0 +1,12 @@
+name = "Hardcore Revival"
+filename = "hardcorerevival-fabric-1.20.1-20.1.19.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HqKoXaXz/versions/XXZxvMBQ/hardcorerevival-fabric-1.20.1-20.1.19.jar"
+hash-format = "sha1"
+hash = "d823e85d065edbf22d15a2392217a5062ba09d99"
+
+[update.modrinth]
+mod-id = "HqKoXaXz"
+version = "XXZxvMBQ"

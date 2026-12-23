@@ -1,0 +1,12 @@
+name = "Particle Rain"
+filename = "particlerain-4.0.4+1.20.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/nrikgvxm/versions/GVRnWu1k/particlerain-4.0.4%2B1.20.1-fabric.jar"
+hash-format = "sha1"
+hash = "12d70495b4ac899e162bcc89c44c80c81a5c36d2"
+
+[update.modrinth]
+mod-id = "nrikgvxm"
+version = "GVRnWu1k"

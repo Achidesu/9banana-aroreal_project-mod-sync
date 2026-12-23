@@ -1,0 +1,12 @@
+name = "MmmMmmMmmMmm"
+filename = "dummmmmmy-1.20-2.0.12-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Adega8YN/versions/6VosBxNt/dummmmmmy-1.20-2.0.12-fabric.jar"
+hash-format = "sha1"
+hash = "4d34137a8bd1d8f6dd95473b6d15b75c417c269e"
+
+[update.modrinth]
+mod-id = "Adega8YN"
+version = "6VosBxNt"

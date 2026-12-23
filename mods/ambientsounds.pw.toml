@@ -1,0 +1,12 @@
+name = "AmbientSounds"
+filename = "AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fM515JnW/versions/skzzVNCx/AmbientSounds_FABRIC_v6.3.11_mc1.20.1.jar"
+hash-format = "sha1"
+hash = "0a1875ca8c166263bd0ed601cae6a1ec5d95a633"
+
+[update.modrinth]
+mod-id = "fM515JnW"
+version = "skzzVNCx"

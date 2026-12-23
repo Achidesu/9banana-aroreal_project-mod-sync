@@ -1,0 +1,12 @@
+name = "Camerapture"
+filename = "Camerapture-1.10.12+mc1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9dzLWnmZ/versions/1vM6GzIZ/Camerapture-1.10.12%2Bmc1.20.1-fabric.jar"
+hash-format = "sha1"
+hash = "71f57b4da9aae2d62dd82412d98a397c70a4a895"
+
+[update.modrinth]
+mod-id = "9dzLWnmZ"
+version = "1vM6GzIZ"

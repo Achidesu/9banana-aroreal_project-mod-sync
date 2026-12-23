@@ -1,0 +1,12 @@
+name = "Icarus"
+filename = "Icarus-Fabric-2.14.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Dw7M6XKW/versions/qi3ldOeT/Icarus-Fabric-2.14.1.jar"
+hash-format = "sha1"
+hash = "1885e10e774da209aff5312f2e90f0b239a8250d"
+
+[update.modrinth]
+mod-id = "Dw7M6XKW"
+version = "qi3ldOeT"

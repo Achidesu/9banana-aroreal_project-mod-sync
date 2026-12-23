@@ -1,0 +1,12 @@
+name = "MrCrayfish's Furniture Mod Tools: Refurbished"
+filename = "furniture_mod_tools_refurbished-1.0.1-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wjNYBh7l/versions/inGsPrUM/furniture_mod_tools_refurbished-1.0.1-fabric-1.20.1.jar"
+hash-format = "sha1"
+hash = "ce573f053d69fa5ce8eca813a999733afeffde5b"
+
+[update.modrinth]
+mod-id = "wjNYBh7l"
+version = "inGsPrUM"

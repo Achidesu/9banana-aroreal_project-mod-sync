@@ -1,0 +1,12 @@
+name = "Create: Steam 'n' Rails"
+filename = "Steam_Rails-1.7.4+fabric-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZzjhlDgM/versions/f1qqv2gc/Steam_Rails-1.7.4%2Bfabric-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "c761216c32587cd4b1e5b938339771a0d78f4255"
+
+[update.modrinth]
+mod-id = "ZzjhlDgM"
+version = "f1qqv2gc"

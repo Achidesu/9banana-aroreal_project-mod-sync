@@ -1,0 +1,12 @@
+name = "DBTools for Axiom"
+filename = "DBTools-2.4.4+MC1.20.1-AX6.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6SWRzDjk/versions/zBKD1LSD/DBTools-2.4.4%2BMC1.20.1-AX6.1.5.jar"
+hash-format = "sha1"
+hash = "3212cf411a64b7cdf972f4c7ac45c088bfac2862"
+
+[update.modrinth]
+mod-id = "6SWRzDjk"
+version = "zBKD1LSD"

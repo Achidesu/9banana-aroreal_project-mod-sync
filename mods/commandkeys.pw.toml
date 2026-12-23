@@ -1,0 +1,12 @@
+name = "Command Keys"
+filename = "commandkeys-fabric-2.4.0+1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/65UyswbY/versions/Stbv4d97/commandkeys-fabric-2.4.0%2B1.20.1.jar"
+hash-format = "sha1"
+hash = "436186347964bbbd1f47d1adb864bde7743e3ced"
+
+[update.modrinth]
+mod-id = "65UyswbY"
+version = "Stbv4d97"

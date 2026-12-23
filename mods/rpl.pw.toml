@@ -1,0 +1,12 @@
+name = "Ritchie's Projectile Library"
+filename = "ritchiesprojectilelib-2.1.1+mc.1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B3pb093D/versions/OHbO1aoO/ritchiesprojectilelib-2.1.1%2Bmc.1.20.1-fabric.jar"
+hash-format = "sha1"
+hash = "eb1201c6a6e6149a96914f5f713349dda29c6353"
+
+[update.modrinth]
+mod-id = "B3pb093D"
+version = "OHbO1aoO"

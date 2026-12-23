@@ -1,0 +1,12 @@
+name = "Diegesis"
+filename = "diegesis-fabric-1.20.1-1.0.0-beta.22.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/WybUHlkr/diegesis-fabric-1.20.1-1.0.0-beta.22.jar"
+hash-format = "sha1"
+hash = "09d2aa0694be05de0be0fa66c925518c91106d11"
+
+[update.modrinth]
+mod-id = "pyljrXOa"
+version = "WybUHlkr"

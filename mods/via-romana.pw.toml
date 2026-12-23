@@ -1,0 +1,12 @@
+name = "Via Romana: Infrastructure-Driven Fast Travel"
+filename = "via_romana-2.2.3+1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FVToiKwr/versions/d4GYLwBN/via_romana-2.2.3%2B1.20.1-fabric.jar"
+hash-format = "sha1"
+hash = "4d3a143498a4cc895edea63593cb609d9affb435"
+
+[update.modrinth]
+mod-id = "FVToiKwr"
+version = "d4GYLwBN"
