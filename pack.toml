@@ -1,0 +1,11 @@
+name = "mod101"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b8e915d7c956fb91a0ac051142722eaf7af86057734435b88fe3f801af69ac20"
+
+[versions]
+minecraft = "1.20.1"
+fabric = "0.20.1"
