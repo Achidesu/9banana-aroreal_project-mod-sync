@@ -429,3 +429,7 @@ metafile = true
 file = "mods/data-anchor.pw.toml"
 hash = "432d8de53a60137b57e8c668132e34510e7e3aa8dac324621781d79d501e65e3"
 metafile = true
+
+[[files]]
+file = "mods/magicsystem-0.8.0.jar"
+hash = "f40791e1dd5c8c7fc3d81be249babcbe330123bf4172cb37ad4de072c0d254e5"
