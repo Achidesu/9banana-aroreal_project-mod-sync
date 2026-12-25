@@ -16,11 +16,6 @@ hash = "102ea18d88461be66a37b6ac6390ee87a019243214e11a350f1490576fea5e8c"
 metafile = true
 
 [[files]]
-file = "mods/magicsystem.pw.toml"
-hash = "102ea18d88461be66a37b6ac6390ee87a019243214e11a350f1490576fea5e8c"
-metafile = true
-
-[[files]]
 file = "mods/plasmo-voice.pw.toml"
 hash = "53a3dd2890b4f393915751e3d603c1f256dccaec0914f82725dd3a59157a33ca"
 metafile = true
