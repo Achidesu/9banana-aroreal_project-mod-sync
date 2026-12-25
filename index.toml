@@ -11,6 +11,16 @@ hash = "abf929fa8cf38cc02c2b5f24f270f694dd832696dd83a8956d9bbfe6161156d5"
 metafile = true
 
 [[files]]
+file = "mods/magic-system.pw.toml"
+hash = "102ea18d88461be66a37b6ac6390ee87a019243214e11a350f1490576fea5e8c"
+metafile = true
+
+[[files]]
+file = "mods/magicsystem.pw.toml"
+hash = "102ea18d88461be66a37b6ac6390ee87a019243214e11a350f1490576fea5e8c"
+metafile = true
+
+[[files]]
 file = "mods/plasmo-voice.pw.toml"
 hash = "53a3dd2890b4f393915751e3d603c1f256dccaec0914f82725dd3a59157a33ca"
 metafile = true
@@ -429,7 +439,3 @@ metafile = true
 file = "mods/data-anchor.pw.toml"
 hash = "432d8de53a60137b57e8c668132e34510e7e3aa8dac324621781d79d501e65e3"
 metafile = true
-
-[[files]]
-file = "mods/magicsystem-0.27.0.jar"
-hash = "80c68760f99f89950dc340fa632dd08a7bf19a1478c52423ce78a335e8ac2975"
