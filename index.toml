@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/magic-system.pw.toml"
-hash = "745e6c92e50ad07234d2115eec0ec54c718bf8c6eea05e5e22e675cc1cee3b73"
+hash = "9c7041614c93a3a059e1686a815da173740736fddac76e44de7c54a63ffeec71"
 metafile = true
 
 [[files]]
