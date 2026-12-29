@@ -12,7 +12,7 @@ metafile = true
 
 [[files]]
 file = "mods/magic-system.pw.toml"
-hash = "be9f252c2e9e00af84f9f9501b38debecb90e80c581f93b91e2b164296985bd0"
+hash = "80230cca8ba0c1795cf1e1439798f054f44aa4069f5516e2f516cb388f2fae37"
 metafile = true
 
 [[files]]
@@ -248,6 +248,11 @@ metafile = true
 [[files]]
 file = "mods/create-fabric.pw.toml"
 hash = "16863cc3cc9ed9d13dacb7333892aed02f55a8275de82febb442dbec107d1b19"
+metafile = true
+
+[[files]]
+file = "mods/freecam.pw.toml"
+hash = "95c3a0688879f364077b3def4454df7ec315b9a682c2103b085a292dff314655"
 metafile = true
 
 [[files]]
