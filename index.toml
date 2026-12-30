@@ -196,11 +196,6 @@ hash = "4d518fd8b6a9775a6ca7ba49ab9dba1ed7ffa7873881cccc9b119611687642c2"
 metafile = true
 
 [[files]]
-file = "mods/xaeros-world-map.pw.toml"
-hash = "5cca52b6672e2fc9ff5746c5f2ba8c6db718671fbcab9493e76a9aeca5e3a078"
-metafile = true
-
-[[files]]
 file = "mods/indium.pw.toml"
 hash = "499c160834cb86b09e09f7e78142640aadb79df9cd59f6dcb73179c2b87c45d4"
 metafile = true
