@@ -1,0 +1,8 @@
+name = "Character Profile"
+filename = "charprofile-1.1.1-client.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Achidesu/9banana-aroreal_project-mod-sync/releases/download/modsync-jars-main/bc05a653-charprofile-1.1.1-client.jar"
+hash-format = "sha1"
+hash = "bc05a6536ff7c778cf8a864a81843b0d1d38c16c"

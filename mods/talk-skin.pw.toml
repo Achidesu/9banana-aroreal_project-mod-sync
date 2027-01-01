@@ -1,0 +1,8 @@
+name = "Talk Skin"
+filename = "talkskin-1.1.2-client.jar"
+side = "client"
+
+[download]
+url = "https://github.com/Achidesu/9banana-aroreal_project-mod-sync/releases/download/modsync-jars-main/7190b3b8-talkskin-1.1.2-client.jar"
+hash-format = "sha1"
+hash = "7190b3b8b0fd52b3a922e109aedcb333c508c045"

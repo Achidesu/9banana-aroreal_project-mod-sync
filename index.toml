@@ -11,8 +11,18 @@ hash = "abf929fa8cf38cc02c2b5f24f270f694dd832696dd83a8956d9bbfe6161156d5"
 metafile = true
 
 [[files]]
-file = "mods/magic-system.pw.toml"
-hash = "f9ee07d15a9d703de8c74be81fce57d740a686a71c550c0306ea66661d0c2022"
+file = "mods/talk-skin.pw.toml"
+hash = "cb93c28721651d8e74deb406eb57b9f196e3ac7185c4cdb62ddaad90c98df7fd"
+metafile = true
+
+[[files]]
+file = "mods/charprofile.pw.toml"
+hash = "aa85d2a751b37be4db45b97698eccaf93649fbd6d28286f3b5677d91c23a3b77"
+metafile = true
+
+[[files]]
+file = "mods/magicsystem.pw.toml"
+hash = "c5976c9eb4473baf6c32ab52dc0ede7e6fd16eaa06a2e8b05ab73c124667128c"
 metafile = true
 
 [[files]]
