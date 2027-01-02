@@ -1,8 +1,8 @@
 name = "Magic System"
-filename = "magicsystem-0.146.1.jar"
+filename = "magicsystem-0.150.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Achidesu/9banana-aroreal_project-mod-sync/releases/download/modsync-jars-main/b00c6b10-magicsystem-0.146.1.jar"
+url = "https://github.com/Achidesu/9banana-aroreal_project-mod-sync/releases/download/modsync-jars-main/2f6612b4-magicsystem-0.150.1.jar"
 hash-format = "sha1"
-hash = "b00c6b1064429163e58fab60f5876c7b752aeda0"
+hash = "2f6612b42177f6a946ca52792b902e0214920bca"
